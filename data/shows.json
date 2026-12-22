@@ -537,5 +537,59 @@
         "embed_url": "https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&feed=%2Fnoa_elran%2F10610_yaniv_schonfeld_things_that_should_not_be_played_on_the_radio%2F",
         "image_url": "https://thumbnailer.mixcloud.com/unsafe/600x600/extaudio/3/d/6/b/1f1b-41e9-4dd8-9f16-29dd540cbb2c",
         "play_count": 2
+    },
+    {
+        "id": "bot-rakuv-01-2017-11-02",
+        "title": "בוט רקוב 1 / Bot Rakuv 1",
+        "series": "Bot Rakuv",
+        "date": "2017-11-02",
+        "host": "Yaniv Schonfeld (Yaniv Peirot)",
+        "guest": "",
+        "tags": [
+            "Halas Radio",
+            "Drones",
+            "Experimental"
+        ],
+        "playlist": "",
+        "description": "First broadcast on Halas Radio, Holon.",
+        "type": "local_audio",
+        "src": "./bot-rakuv-01.mp3",
+        "image_url": "https://willbearfruits.github.io/kloom-radio/assets/bot-rakuv-01.jpg"
+    },
+    {
+        "id": "bot-rakuv-02-2017-11-14",
+        "title": "בוט רקוב 2 / Bot Rakuv 2",
+        "series": "Bot Rakuv",
+        "date": "2017-11-14",
+        "host": "Yaniv Schonfeld (Yaniv Peirot)",
+        "guest": "",
+        "tags": [
+            "Halas Radio",
+            "Drones",
+            "Experimental"
+        ],
+        "playlist": "",
+        "description": "Second broadcast on Halas Radio, Holon.\n\nCerberus Shoal - The Real Ding\nGrouper - Alien Observer\nCrystal Castles - Kept\nMiley Cyrus feat. Will Bear Fruits - Wrecking Ball, but every time she says \"wreck\" or \"break\" it goes faster\nScout Niblett - Hot to Death\nDiamanda Galas - I Put a Spell on You\nMeredith Monk - Turtle Dream",
+        "type": "local_audio",
+        "src": "./bot-rakuv-02.mp3",
+        "image_url": "https://willbearfruits.github.io/kloom-radio/assets/bot-rakuv-02.jpg"
+    },
+    {
+        "id": "bot-rakuv-03-2018-10-31",
+        "title": "בוט רקוב 3 / Bot Rakuv 3",
+        "series": "Bot Rakuv",
+        "date": "2018-10-31",
+        "host": "Yaniv Schonfeld (Yaniv Peirot)",
+        "guest": "",
+        "tags": [
+            "Halas Radio",
+            "Drones",
+            "Experimental"
+        ],
+        "playlist": "",
+        "description": "Third broadcast on Halas Radio, Holon.",
+        "type": "local_audio",
+        "src": "./bot-rakuv-03.mp3",
+        "image_url": "https://willbearfruits.github.io/kloom-radio/assets/bot-rakuv-03.jpg"
     }
 ]

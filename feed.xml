@@ -4,7 +4,7 @@
     <title>KLOOM LO KADOSH</title>
     <link>https://willbearfruits.github.io/kloom-radio/</link>
     <description>Nothing Is Holy. Experimental radio archive.</description>
-    <lastBuildDate>Tue, 10 Feb 2026 17:52:09 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:47:15 +0000</lastBuildDate>
     <atom:link href="https://willbearfruits.github.io/kloom-radio/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>הבוטים הקימו דת ברשת החברתית הסודית</title>
@@ -122,6 +122,38 @@ Venetian Snares - Bashing his head in</description>
       <pubDate>Sun, 02 Feb 2020 00:00:00 +0000</pubDate>
       <category>Nothing Is Holy</category>
       <guid isPermaLink="true">https://willbearfruits.github.io/kloom-radio/shows/hightolerance-2020-02-02.html</guid>
+    </item>
+    <item>
+      <title>בוט רקוב 3 / Bot Rakuv 3</title>
+      <link>https://willbearfruits.github.io/kloom-radio/shows/bot-rakuv-03-2018-10-31.html</link>
+      <description>Third broadcast on Halas Radio, Holon.</description>
+      <pubDate>Wed, 31 Oct 2018 00:00:00 +0000</pubDate>
+      <category>Bot Rakuv</category>
+      <guid isPermaLink="true">https://willbearfruits.github.io/kloom-radio/shows/bot-rakuv-03-2018-10-31.html</guid>
+    </item>
+    <item>
+      <title>בוט רקוב 2 / Bot Rakuv 2</title>
+      <link>https://willbearfruits.github.io/kloom-radio/shows/bot-rakuv-02-2017-11-14.html</link>
+      <description>Second broadcast on Halas Radio, Holon.
+
+Cerberus Shoal - The Real Ding
+Grouper - Alien Observer
+Crystal Castles - Kept
+Miley Cyrus feat. Will Bear Fruits - Wrecking Ball, but every time she says "wreck" or "break" it goes faster
+Scout Niblett - Hot to Death
+Diamanda Galas - I Put a Spell on You
+Meredith Monk - Turtle Dream</description>
+      <pubDate>Tue, 14 Nov 2017 00:00:00 +0000</pubDate>
+      <category>Bot Rakuv</category>
+      <guid isPermaLink="true">https://willbearfruits.github.io/kloom-radio/shows/bot-rakuv-02-2017-11-14.html</guid>
+    </item>
+    <item>
+      <title>בוט רקוב 1 / Bot Rakuv 1</title>
+      <link>https://willbearfruits.github.io/kloom-radio/shows/bot-rakuv-01-2017-11-02.html</link>
+      <description>First broadcast on Halas Radio, Holon.</description>
+      <pubDate>Thu, 02 Nov 2017 00:00:00 +0000</pubDate>
+      <category>Bot Rakuv</category>
+      <guid isPermaLink="true">https://willbearfruits.github.io/kloom-radio/shows/bot-rakuv-01-2017-11-02.html</guid>
     </item>
     <item>
       <title>Breakup</title>

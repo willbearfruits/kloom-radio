@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KLOOM // בוט רקוב 1 / Bot Rakuv 1</title>
+
+    <!-- SEO -->
+    <meta name="description" content="First broadcast on Halas Radio, Holon.">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://widget.mixcloud.com https://www.youtube.com; style-src 'self' 'unsafe-inline'; img-src 'self' https://thumbnailer.mixcloud.com https://i.ytimg.com data:; frame-src https://player-widget.mixcloud.com https://www.youtube.com; media-src 'self' blob:; connect-src 'self' https://api.mixcloud.com;">
+    <meta name="author" content="Yaniv Schonfeld">
+
+    <!-- OpenGraph / Facebook -->
+    <meta property="og:type" content="music.song">
+    <meta property="og:url" content="https://willbearfruits.github.io/kloom-radio/shows/bot-rakuv-01-2017-11-02.html">
+    <meta property="og:title" content="בוט רקוב 1 / Bot Rakuv 1 // KLOOM LO KADOSH">
+    <meta property="og:description" content="First broadcast on Halas Radio, Holon.">
+    <meta property="og:image" content="https://willbearfruits.github.io/kloom-radio/assets/og/bot-rakuv-01-2017-11-02.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="Kloom Lo Kadosh">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://willbearfruits.github.io/kloom-radio/shows/bot-rakuv-01-2017-11-02.html">
+    <meta property="twitter:title" content="בוט רקוב 1 / Bot Rakuv 1 // KLOOM LO KADOSH">
+    <meta property="twitter:description" content="First broadcast on Halas Radio, Holon.">
+    <meta property="twitter:image" content="https://willbearfruits.github.io/kloom-radio/assets/og/bot-rakuv-01-2017-11-02.png">
+
+    <style>
+        body {
+            background-color: #0000ff; /* Blue Screen of Death Blue */
+            color: #ffff00;
+            font-family: 'Impact', sans-serif;
+            margin: 0;
+            padding: 10px;
+            padding-bottom: 90px;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+        h1 {
+            font-size: 8vw;
+            line-height: 0.8;
+            margin: 0;
+            text-transform: uppercase;
+            mix-blend-mode: difference;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: -1;
+            opacity: 0.3;
+            transform: rotate(-5deg);
+            white-space: nowrap;
+        }
+        .nav {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 100;
+        }
+        .nav a {
+            background: #000;
+            color: #fff;
+            text-decoration: none;
+            padding: 10px 20px;
+            font-family: monospace;
+            font-weight: bold;
+            border: 2px solid #fff;
+        }
+        .nav a:hover {
+            background: #fff;
+            color: #000;
+        }
+        .container {
+            margin-top: 15vh;
+            display: flex;
+            flex-direction: column;
+            gap: 50px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            margin-bottom: 100px;
+        }
+        .box {
+            background: #ff00ff;
+            border: 5px solid #000;
+            padding: 30px;
+            box-shadow: 15px 15px 0px #000;
+            transform: skew(-2deg);
+        }
+        .box-header {
+            background: #000;
+            color: #fff;
+            display: inline-block;
+            padding: 5px 15px;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 1.2rem;
+            margin-top: -55px;
+            margin-bottom: 20px;
+            transform: skew(2deg);
+        }
+        .show-title {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            color: #000;
+            text-shadow: 2px 2px 0px #fff;
+        }
+        .metadata {
+            font-family: monospace;
+            background: #ffff00;
+            color: #000;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: 2px solid #000;
+            display: inline-block;
+        }
+        .tags span {
+            background: #000;
+            color: #fff;
+            padding: 2px 5px;
+            margin-right: 5px;
+            font-size: 0.8rem;
+        }
+        iframe {
+            border: 5px solid black;
+            background: #000;
+        }
+        .description {
+            font-family: 'Courier New', Courier, monospace;
+            font-weight: bold;
+            background: #000;
+            color: #00ff00;
+            padding: 15px;
+            margin-top: 20px;
+            border: 2px dashed #00ff00;
+        }
+        .footer {
+            text-align: center;
+            font-family: monospace;
+            margin-top: 50px;
+            color: #fff;
+        }
+    </style>
+    <link rel="icon" href="../assets/favicon.svg">
+    <link rel="canonical" href="https://willbearfruits.github.io/kloom-radio/shows/bot-rakuv-01-2017-11-02.html">
+    <link rel="alternate" type="application/rss+xml" title="KLOOM LO KADOSH" href="../feed.xml">
+    <link rel="stylesheet" href="../assets/player.css">
+    <!-- Plausible Analytics – uncomment and set your domain -->
+    <!-- <script defer src="https://plausible.io/js/script.js" data-domain="kloom-radio"></script> -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "PodcastEpisode",
+        "name": "בוט רקוב 1 / Bot Rakuv 1",
+        "partOfSeries": {
+            "@type": "PodcastSeries",
+            "name": "Bot Rakuv",
+            "url": "https://willbearfruits.github.io/kloom-radio"
+        },
+        "datePublished": "2017-11-02",
+        "description": "First broadcast on Halas Radio, Holon.",
+        "url": "https://willbearfruits.github.io/kloom-radio/shows/bot-rakuv-01-2017-11-02.html"
+    }
+    </script>
+</head>
+<body>
+    <!-- ── Persistent Player Bar ── -->
+<div id="kloom-player">
+  <div class="kp-bar">
+    <button class="kp-play-btn" id="kp-play-btn" onclick="KloomPlayer.togglePlay()">▶</button>
+    <div class="kp-info">
+      <div class="kp-title" id="kp-title">—</div>
+      <div class="kp-meta"  id="kp-meta">—</div>
+    </div>
+    <div class="kp-mid" id="kp-mid"></div>
+    <button class="kp-close-btn" onclick="KloomPlayer.close()">✕</button>
+  </div>
+</div>
+
+    <h1>NOTHING<br>IS HOLY</h1>
+
+    <div class="nav">
+        <a href="../">/// BACK_TO_ARCHIVE</a>
+    </div>
+    
+    <div class="container">
+        <div class="box">
+            <div class="box-header">// Bot Rakuv // bot-rakuv-01-2017-11-02</div>
+            
+            <div class="show-title">בוט רקוב 1 / Bot Rakuv 1</div>
+            
+            <div class="metadata">
+                DATE: 2017-11-02<br>
+                HOST: Yaniv Schonfeld (Yaniv Peirot)<br>
+                
+                
+                <div class="tags" style="margin-top: 10px;">
+                    <span>#Halas Radio</span><span>#Drones</span><span>#Experimental</span>
+                </div>
+            </div>
+
+            
+            <button class="show-play-btn"
+                    onclick='KloomPlayer.load({"id": "bot-rakuv-01-2017-11-02", "title": "בוט רקוב 1 / Bot Rakuv 1", "series": "Bot Rakuv", "date": "2017-11-02", "host": "Yaniv Schonfeld (Yaniv Peirot)", "guest": "", "tags": ["Halas Radio", "Drones", "Experimental"], "playlist": "", "description": "First broadcast on Halas Radio, Holon.", "type": "local_audio", "src": "./bot-rakuv-01.mp3", "image_url": "https://willbearfruits.github.io/kloom-radio/assets/bot-rakuv-01.jpg", "audio_url": "https://willbearfruits.github.io/kloom-radio/bot-rakuv-01.mp3", "show_url": "https://willbearfruits.github.io/kloom-radio/shows/bot-rakuv-01-2017-11-02.html"})'
+                    aria-label="Play בוט רקוב 1 / Bot Rakuv 1">
+                <span>▶</span> PLAY
+            </button>
+            
+
+            
+            <div class="description">
+                First broadcast on Halas Radio, Holon.
+            </div>
+            
+            
+            
+        </div>
+    </div>
+
+    <div class="nav-links">
+        <a href="../">ARCHIVE</a>
+        <a href="../about.html">ABOUT</a>
+        <a href="../contact.html">CONTACT</a>
+        <a href="../feed.xml">RSS</a>
+        <a href="https://www.patreon.com/Seriousshit" target="_blank" rel="noopener noreferrer">PATREON</a>
+    </div>
+
+    <div class="footer">
+        KLOOM LO KADOSH RADIO ARCHIVE // GENERATED 2026-12-22 18:47:15
+    </div>
+
+    <script src="../assets/player.js"></script>
+    <script>KloomPlayer.restore();</script>
+</body>
+</html>
