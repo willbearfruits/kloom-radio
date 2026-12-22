@@ -4,7 +4,7 @@
     <title>KLOOM LO KADOSH</title>
     <link>https://willbearfruits.github.io/kloom-radio/</link>
     <description>Nothing Is Holy. Experimental radio archive.</description>
-    <lastBuildDate>Tue, 22 Dec 2026 16:47:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:55:37 +0000</lastBuildDate>
     <atom:link href="https://willbearfruits.github.io/kloom-radio/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>הבוטים הקימו דת ברשת החברתית הסודית</title>
@@ -104,6 +104,22 @@ Nothing is holly.</description>
       <pubDate>Fri, 27 Oct 2023 00:00:00 +0000</pubDate>
       <category>Nothing Is Holy</category>
       <guid isPermaLink="true">https://willbearfruits.github.io/kloom-radio/shows/no-sleep-2023-10-27.html</guid>
+    </item>
+    <item>
+      <title>מדברים משחקים 12: אומנות במשחקים עם יניב שיינפלד</title>
+      <link>https://willbearfruits.github.io/kloom-radio/shows/interview-medabrim-mishakim-2022-11-06.html</link>
+      <description>Interview in Hebrew, 51 minutes. Art in games, glitches, uncoding and VR.</description>
+      <pubDate>Sun, 06 Nov 2022 00:00:00 +0000</pubDate>
+      <category>Interviews</category>
+      <guid isPermaLink="true">https://willbearfruits.github.io/kloom-radio/shows/interview-medabrim-mishakim-2022-11-06.html</guid>
+    </item>
+    <item>
+      <title>חדר אמן 018: יניב שיינפלד</title>
+      <link>https://willbearfruits.github.io/kloom-radio/shows/interview-heder-oman-2020-08-27.html</link>
+      <description>Interview in Hebrew, 42 minutes. Music as sculpting in air, Nevela, Kill All Unicorns, Super Mario Life and the first show at the Rosa.</description>
+      <pubDate>Thu, 27 Aug 2020 00:00:00 +0000</pubDate>
+      <category>Interviews</category>
+      <guid isPermaLink="true">https://willbearfruits.github.io/kloom-radio/shows/interview-heder-oman-2020-08-27.html</guid>
     </item>
     <item>
       <title>hightolerance - mixtape - crazy shit - dont listen</title>

@@ -817,6 +817,17 @@
         </div>
         {% endif %}
 
+        <!-- Section: INTERVIEWS -->
+        {% set interviews = shows | selectattr('series', 'equalto', 'Interviews') | list %}
+        {% if interviews|length > 0 %}
+        <div class="section-header" style="margin-top: 60px;">// INTERVIEWS ראיונות</div>
+        <div class="show-list">
+            {% for show in interviews %}
+                {% include "show_item_partial.html" %}
+            {% endfor %}
+        </div>
+        {% endif %}
+
         <!-- Section: VISUAL VOICE (Kol Hazuti) -->
         {% set visual_voice = shows | selectattr('series', 'equalto', 'Kol Hazuti') | list %}
         {% if visual_voice|length > 0 %}

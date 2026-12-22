@@ -27,8 +27,9 @@ Kloom Lo Kadosh (Nothing Is Holy) is a radio project hosted by Yaniv Schonfeld. 
 - 🔊 **Nothing Is Holy:** Mixtapes, live broadcasts, and experimental sessions (No Sleep For The Wicked, Creative Destruction)
 - 📻 **Kol Hazuti (Visual Voice):** Classic interview archive series hosted by Noa Elran (2009-2010)
 - 🤖 **Bot Rakuv:** Three shows made for Halas Radio, Holon (2017-2018)
+- 🎤 **Interviews:** Two interviews with Yaniv Schonfeld (2020, 2022)
 
-**Total Shows:** 21 archived broadcasts spanning 2009-2026
+**Total Shows:** 23 archived broadcasts spanning 2009-2026
 
 ---
 
